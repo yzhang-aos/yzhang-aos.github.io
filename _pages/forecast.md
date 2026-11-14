@@ -10,6 +10,15 @@ related_publications: zhang2024forecasting
 
 
 <div class="update-header">
+  <span class="update-date">November 2026</span>
+  <h2 class="update-title">Update: 2027 tropical land TWmax as El Niño keeps strengthening</h2>
+</div>
+
+El Niño has continued to strengthen. NOAA's [Climate Prediction Center](https://www.cpc.ncep.noaa.gov/products/analysis_monitoring/enso_advisory/ensodisc.shtml) (12 November 2026) reports a strong-to-very strong El Niño as likely through January–March 2027 (greater than a 79% chance), with about a 60% chance of a historic event for October–December and November–January. The latest [IRI/CPC ENSO plume](https://iri.columbia.edu/our-expertise/climate/forecasts/enso/current/?enso_tab=enso-sst_table) (19 October 2026) puts the multi-model mean NDJ 2026–27 Niño 3.4 anomaly at **+3.5°C**, up from +3.17°C in the August plume.
+
+Applying the regression of [Zhang et al. (2024)](https://agupubs.onlinelibrary.wiley.com/doi/full/10.1029/2023GL106990), the 2027 tropical land mean TWmax is predicted to be 26.42°C (26.16–26.67°C) — an 87% chance of exceeding the record of 26.30°C set in 2024.
+
+<div class="update-header">
   <span class="update-date">September 2026</span>
   <h2 class="update-title">Forecast: 2027 tropical land TWmax under a historically strong El Niño</h2>
 </div>
